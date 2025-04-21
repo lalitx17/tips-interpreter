@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.exe
+tips
+lex.yy.c
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak 
